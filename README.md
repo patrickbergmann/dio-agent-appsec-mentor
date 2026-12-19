@@ -30,6 +30,8 @@
 │   ├── persona.md
 │   ├── knowledge/
 │   │   └── security-basics.md
+├── scripts/
+│   └── app.py
 ├── skills/
 │   └── vulnerability-analysis/
 │       ├── SKILL.md
@@ -76,7 +78,7 @@ Quando recebe uma solicitação vaga sem código ou ambiente definido, o agente 
 
 > *Assumiu corretamente a etapa 1: travando a execução por falta de contexto.*
 
-### B. Análise Técnica do `app.py` (Com a Skill Especializada)
+### B. Análise Técnica do [app.py](scripts/app.py) (Com a Skill Especializada)
 Resultado do agente aplicando o fluxo completo (conceito, investigação, cálculo de severidade com guardrails e mitigação específica):
 
 <p align="center">
